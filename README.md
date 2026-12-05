@@ -6,6 +6,26 @@
 
 **Egern** 是一款功能丰富且强大的网络工具，专为代理、拦截和修改网络流量而设计。
 
+<a name="egern-get-subscription-url"></a>
+
+## 获取订阅地址
+
+登录机场用户中心，复制 Egern 兼容的**节点订阅地址**。首次配置时先[导入 YAML 模板](#egern-import-config-template)，再[把订阅地址填入模板的外部策略组](#egern-add-subscription)。
+
+复制地址前可关闭浏览器自动翻译，避免链接被改写。
+
+✈️ **VPN机场套餐与价格比较** · [比较机场套餐](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+
+按价格、流量和套餐类型初筛，再进入详情核对线路、解锁与优惠。
+
+<a name="egern-download"></a>
+
+## Egern 客户端下载
+
+<img src="https://i.eoht.net/logo/egern.svg" alt="" width="28"> [**Egern**](https://apps.apple.com/us/app/egern/id1616105820)
+
+Egern 是一款功能丰富且强大的网络工具，专门用于代理、拦截和修改网络流量。
+
 本文采用“导入 YAML 模板 → 填写外部订阅 → 选择策略 → 开启 VPN → 查看请求”的流程。模板提供 DNS、规则和策略组结构，节点订阅提供可用代理，两者不是同一种内容。
 
 | 核对项 | 说明 |
@@ -17,28 +37,9 @@
 
 功能说明见 [Egern 官网](https://egernapp.com/)。本文只配置基础代理，重写与脚本功能按需另行了解。
 
-<a name="egern-download"></a>
-
-## Egern 客户端下载
-
-<img src="https://i.eoht.net/logo/egern.svg" alt="" width="28"> [**Egern**](https://apps.apple.com/us/app/egern/id1616105820)
-
-Egern 是一款功能丰富且强大的网络工具，专门用于代理、拦截和修改网络流量。
-
 <a name="egern-subscription-setup"></a>
 
 ## Egern 添加订阅教程
-
-<a name="egern-get-subscription-url"></a>
-
-### 获取订阅地址
-
-✈️ **VPN机场套餐与价格比较** · [比较机场套餐](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
-
-按价格、流量和套餐类型初筛，再进入详情核对线路、解锁与优惠。
-
-登录机场官网后台，复制 **订阅链接**。\
-⚠️ 建议**关闭浏览器自动翻译功能**，避免订阅链接被错误处理。
 
 <a name="egern-import-config-template"></a>
 
